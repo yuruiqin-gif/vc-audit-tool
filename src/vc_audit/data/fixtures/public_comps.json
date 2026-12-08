@@ -1,0 +1,153 @@
+{
+ "_meta": {
+  "source": "Mock public comps provider (fictional companies, synthetic financials)",
+  "retrieved": "2026-12-01",
+  "financials_period": "LTM as of 2026-09-30"
+ },
+ "companies": [
+  {
+   "ticker": "NWCL",
+   "name": "Northwind Cloud",
+   "sector": "saas",
+   "enterprise_value": 8200000000.0,
+   "ltm_revenue": 1000000000.0,
+   "ltm_ebitda": 180000000.0
+  },
+  {
+   "ticker": "LEDG",
+   "name": "LedgerLoop",
+   "sector": "saas",
+   "enterprise_value": 3150000000.0,
+   "ltm_revenue": 450000000.0,
+   "ltm_ebitda": 40000000.0
+  },
+  {
+   "ticker": "FLOW",
+   "name": "Flowstate Software",
+   "sector": "saas",
+   "enterprise_value": 12600000000.0,
+   "ltm_revenue": 1200000000.0,
+   "ltm_ebitda": 310000000.0
+  },
+  {
+   "ticker": "TIDY",
+   "name": "TidyDesk",
+   "sector": "saas",
+   "enterprise_value": 1240000000.0,
+   "ltm_revenue": 200000000.0,
+   "ltm_ebitda": -15000000.0
+  },
+  {
+   "ticker": "QRTZ",
+   "name": "Quartz Systems",
+   "sector": "saas",
+   "enterprise_value": 5640000000.0,
+   "ltm_revenue": 600000000.0,
+   "ltm_ebitda": 95000000.0
+  },
+  {
+   "ticker": "PAYR",
+   "name": "Payrail",
+   "sector": "fintech",
+   "enterprise_value": 4400000000.0,
+   "ltm_revenue": 800000000.0,
+   "ltm_ebitda": 160000000.0
+  },
+  {
+   "ticker": "MINT",
+   "name": "Mintline Financial",
+   "sector": "fintech",
+   "enterprise_value": 2100000000.0,
+   "ltm_revenue": 500000000.0,
+   "ltm_ebitda": 75000000.0
+  },
+  {
+   "ticker": "CLRX",
+   "name": "ClearExchange",
+   "sector": "fintech",
+   "enterprise_value": 9100000000.0,
+   "ltm_revenue": 1300000000.0,
+   "ltm_ebitda": 420000000.0
+  },
+  {
+   "ticker": "VLT",
+   "name": "Vaultic",
+   "sector": "fintech",
+   "enterprise_value": 960000000.0,
+   "ltm_revenue": 300000000.0,
+   "ltm_ebitda": 12000000.0
+  },
+  {
+   "ticker": "TNSR",
+   "name": "Tensor Foundry",
+   "sector": "ai_infrastructure",
+   "enterprise_value": 21000000000.0,
+   "ltm_revenue": 1500000000.0,
+   "ltm_ebitda": 390000000.0
+  },
+  {
+   "ticker": "GRDN",
+   "name": "Gradient Networks",
+   "sector": "ai_infrastructure",
+   "enterprise_value": 6300000000.0,
+   "ltm_revenue": 700000000.0,
+   "ltm_ebitda": -60000000.0
+  },
+  {
+   "ticker": "VCTR",
+   "name": "Vectorworks AI",
+   "sector": "ai_infrastructure",
+   "enterprise_value": 3900000000.0,
+   "ltm_revenue": 300000000.0,
+   "ltm_ebitda": -45000000.0
+  },
+  {
+   "ticker": "INFR",
+   "name": "Inferra",
+   "sector": "ai_infrastructure",
+   "enterprise_value": 9900000000.0,
+   "ltm_revenue": 900000000.0,
+   "ltm_ebitda": 140000000.0
+  },
+  {
+   "ticker": "AXLE",
+   "name": "Axle Automation",
+   "sector": "ai_robotics",
+   "enterprise_value": 4400000000.0,
+   "ltm_revenue": 800000000.0,
+   "ltm_ebitda": 120000000.0
+  },
+  {
+   "ticker": "SRVO",
+   "name": "Servo Dynamics",
+   "sector": "ai_robotics",
+   "enterprise_value": 2800000000.0,
+   "ltm_revenue": 400000000.0,
+   "ltm_ebitda": 30000000.0
+  },
+  {
+   "ticker": "GRIP",
+   "name": "Gripwell Robotics",
+   "sector": "ai_robotics",
+   "enterprise_value": 5040000000.0,
+   "ltm_revenue": 600000000.0,
+   "ltm_ebitda": -20000000.0
+  },
+  {
+   "ticker": "LIDR",
+   "name": "Lidarion",
+   "sector": "ai_robotics",
+   "enterprise_value": 2880000000.0,
+   "ltm_revenue": 300000000.0,
+   "ltm_ebitda": -35000000.0
+  },
+  {
+   "ticker": "MECH",
+   "name": "Mechanica AI",
+   "sector": "ai_robotics",
+   "enterprise_value": 12000000000.0,
+   "ltm_revenue": 1000000000.0,
+   "ltm_ebitda": 210000000.0
+  }
+ ]
+}
